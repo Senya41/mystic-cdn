@@ -1,1 +1,13 @@
-
+[
+  {
+    "number": "01",
+    "name": "MYSTIC",
+    "color": "FF0000",
+    "status": 0,
+    "recommend": true,
+    "newstatus": true,
+    "edgar": "127.0.0.1",
+    "port": 7777,
+    "id": 0
+  }
+]
